@@ -1,5 +1,5 @@
 ---
-title: About
+title: About me
 description: Who is behind Gusions and what this site is for.
 ---
 
