@@ -3,6 +3,10 @@ title: Books
 description: What I'm reading, and the books that stayed with me.
 ---
 
+Most of what I read isn't fiction. It's books about how things work: money, privacy, technology, and the habits that get work done. A few novels make it in too, at the bottom of the list.
+
+It's not everything I read, and it's not a ranking. It's a selection of books that cover some of my interests, grouped by what they're about.
+
 ## Bitcoin and crypto
 
 <ul class="books">
