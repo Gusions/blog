@@ -30,4 +30,4 @@ Each garment stays a plain note with its details in the front matter and its pho
 
 Requires Obsidian 1.10 or later.
 
-> **Private repository.** The code is not public yet. If you would like to try it, [get in touch](/about).
+> **Private repository.** The code is not public yet. If you would like to try it, [get in touch](/about-me).

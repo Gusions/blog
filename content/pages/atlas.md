@@ -30,4 +30,4 @@ A trip is a folder with a few plain notes: overview, itinerary, logistics, budge
 
 Requires Obsidian 1.10 or later.
 
-> **Private repository.** The code is not public yet. If you would like to try it, [get in touch](/about).
+> **Private repository.** The code is not public yet. If you would like to try it, [get in touch](/about-me).

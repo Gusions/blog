@@ -20,4 +20,4 @@ It doesn't change how your plugins work or where your notes live. It is only a d
 
 Requires Obsidian 1.10 or later.
 
-> **Private repository.** The code is not public yet. If you would like to try it, [get in touch](/about).
+> **Private repository.** The code is not public yet. If you would like to try it, [get in touch](/about-me).
