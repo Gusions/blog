@@ -79,7 +79,7 @@ It's not everything I read, and it's not a ranking. It's a selection of books th
 <li><span class="cover"><img src="/assets/covers/reality-transurfing.jpg" alt="" loading="lazy" decoding="async"></span><span class="body"><span class="name">Reality Transurfing</span><span class="what">Vadim Zeland</span></span></li>
 </ul>
 
-## Lives
+## Biographies
 
 <ul class="books">
 <li><span class="cover"><img src="/assets/covers/elon-musk.jpg" alt="" loading="lazy" decoding="async"></span><span class="body"><span class="name">Elon Musk</span><span class="what">Walter Isaacson</span></span></li>
