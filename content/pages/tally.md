@@ -5,6 +5,8 @@ description: A personal finance dashboard for Obsidian, built on top of the spre
 
 Many people who are serious about their money already track it in a spreadsheet: every expense, every source of income, investments, net worth. The spreadsheet is the truth, but it is not a pleasant place to look at your finances, and it lives far from the rest of your notes. Tally reads that spreadsheet and turns it into a dashboard inside Obsidian, without moving your data anywhere else.
 
+Tally has a site of its own: [tally.gusions.com](https://tally.gusions.com/).
+
 ## What you see
 
 - **Overview.** The key numbers at a glance: what came in, what went out and how your net worth is moving.
@@ -27,4 +29,4 @@ Choose the theme, the colour palette and the density. Hide the tabs, cards and f
 
 Requires Obsidian 1.10 or later.
 
-> **Private repository.** The code is not public yet. If you would like to try it, [get in touch](/about-me).
+Code: [GitHub](https://github.com/Gusions/tally). Open source under the GPL-3.0 license.
