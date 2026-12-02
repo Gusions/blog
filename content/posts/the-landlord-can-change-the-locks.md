@@ -1,5 +1,5 @@
 ---
-title: Streaming is a lease
+title: The landlord can change the locks
 date: 29/11/2026
 topics: [thoughts]
 description: What you rent can be taken back. What you hold can't.
