@@ -3,7 +3,7 @@ title: Rack
 description: A visual wardrobe for Obsidian: a closet, an outfit builder and the numbers behind what you wear.
 ---
 
-If you keep your clothes in Obsidian, one note per garment with a photo, you have a tidy list that tells you very little. A note can say you own a jacket; it can't show you how it looks next to the trousers you are about to put on. Rack reads those notes and turns them into a closet you can look at, an outfit board and a set of stats. The idea behind it is in [[notes-cant-show-a-jacket|Notes can't show a jacket]].
+If you keep your clothes in Obsidian, one note per garment with a photo, you have a tidy list that tells you very little. A note can say you own a jacket; it can't show you how it looks next to the trousers you are about to put on. Rack reads those notes and turns them into a closet you can look at, an outfit board and a set of stats. The idea behind it is in [[a-wardrobe-with-no-opinions|A wardrobe with no opinions]].
 
 ## Closet
 
