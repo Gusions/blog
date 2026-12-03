@@ -28,12 +28,12 @@ html[data-theme="mono"] {
   --fg: #000000;
   --muted: #555555;
   --line: #d6d6d6;
-  --accent: #000000;
+  --accent: #173c28;
   color-scheme: light;
 }
 html[data-theme="mono"] a { text-decoration-color: currentColor; }
-html[data-theme="mono"] .content a { color: #000; text-decoration: underline; }
-html[data-theme="mono"] .latest em { color: #000; text-decoration: underline; }
+html[data-theme="mono"] .content a { color: var(--accent); text-decoration: underline; }
+html[data-theme="mono"] .latest em { color: var(--accent); text-decoration: underline; }
 html[data-theme="mono"] hr { border-top-color: #000; }
 html[data-theme="mono"] .content blockquote { border-left-color: #000; color: #333; }
 html[data-theme="mono"] ul.writing a:hover,
