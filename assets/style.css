@@ -226,7 +226,7 @@ html .content .timeline a.tl-row, html[data-theme="mono"] .content .timeline a.t
 .timeline .tl-track { position: relative; height: 0.7em; background: linear-gradient(var(--line), var(--line)) center / 100% 1px no-repeat; }
 .timeline .tl-bar { position: absolute; top: 0; bottom: 0; border-radius: 999px; background: var(--accent); opacity: 0.85; }
 .timeline .tl-row:hover .tl-bar { opacity: 1; }
-html[data-theme="mono"] .timeline .tl-bar { background: #000; }
+html[data-theme="mono"] .timeline .tl-bar { background: var(--accent); }
 .timeline .tl-axis .tl-track { height: 1.6em; background: none; margin-top: 0.3em; }
 .timeline .tl-axis .tl-track span { position: absolute; bottom: 0; transform: translateX(-50%); color: var(--muted); font-variant-numeric: tabular-nums; }
 .timeline .tl-axis .tl-track i { position: absolute; top: 0; height: 0.35em; width: 1px; background: var(--line); }
